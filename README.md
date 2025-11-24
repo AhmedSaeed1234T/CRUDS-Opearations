@@ -30,6 +30,9 @@ The project demonstrates how to manage data dynamically on the client side using
 
 ---
 
+ 
+ <img width="1919" height="1079" alt="Screenshot 2025-11-24 130946" src="https://github.com/user-attachments/assets/456fdb90-c03b-42f9-9ba8-6f84553057a8" />
+
 This project is a clean and fully functional CRUDS system developed using HTML, CSS, and Vanilla JavaScript.
 It demonstrates strong front-end problem-solving skills by implementing complete data management (Create, Read, Update, Delete, Search) without relying on external libraries or frameworks.
 
